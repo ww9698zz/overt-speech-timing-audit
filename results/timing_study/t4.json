@@ -1,0 +1,271 @@
+{
+ "subjects": {
+  "S01": {
+   "pairs": {
+    "n": 15,
+    "rho": 0.692
+   },
+   "residual": 0.1801,
+   "typicality": {
+    "near": 0.3667
+   },
+   "comb_vs_time": {
+    "comb": 0.4659,
+    "time": 0.5261
+   },
+   "p1": 0.2444
+  },
+  "S02": {
+   "pairs": {
+    "n": 15,
+    "rho": 0.261
+   },
+   "residual": 0.3447,
+   "typicality": {
+    "near": 0.3667,
+    "far": 0.3417
+   },
+   "comb_vs_time": {
+    "comb": 0.452,
+    "time": 0.4672
+   },
+   "p1": 0.3384
+  },
+  "S03": {
+   "pairs": {
+    "n": 15,
+    "rho": 0.267
+   },
+   "residual": 0.1804,
+   "typicality": {
+    "near": 0.3583,
+    "far": 0.22
+   },
+   "comb_vs_time": {
+    "comb": 0.478,
+    "time": 0.5659
+   },
+   "p1": 0.2692
+  },
+  "S04": {
+   "pairs": {
+    "n": 15,
+    "rho": -0.203
+   },
+   "residual": 0.2199,
+   "typicality": {
+    "near": 0.3467,
+    "far": 0.24
+   },
+   "comb_vs_time": {
+    "comb": 0.3675,
+    "time": 0.3141
+   },
+   "p1": 0.2857
+  },
+  "S05": {
+   "pairs": {
+    "n": 15,
+    "rho": 0.414
+   },
+   "residual": 0.2584,
+   "typicality": {
+    "near": 0.4533,
+    "far": 0.4667
+   },
+   "comb_vs_time": {
+    "comb": 0.6465,
+    "time": 0.5814
+   },
+   "p1": 0.4644
+  },
+  "S06": {
+   "pairs": {
+    "n": 15,
+    "rho": -0.014
+   },
+   "residual": 0.3187,
+   "typicality": {
+    "near": 0.31,
+    "far": 0.355
+   },
+   "comb_vs_time": {
+    "comb": 0.5183,
+    "time": 0.5467
+   },
+   "p1": 0.3425
+  },
+  "S07": {
+   "pairs": {
+    "n": 15,
+    "rho": -0.068
+   },
+   "residual": 0.1153,
+   "typicality": {
+    "near": 0.105,
+    "far": 0.0933
+   },
+   "comb_vs_time": {
+    "comb": 0.3208,
+    "time": 0.4118
+   },
+   "p1": 0.102
+  },
+  "S08": {
+   "pairs": {
+    "n": 15,
+    "rho": 0.372
+   },
+   "residual": 0.1517,
+   "typicality": {
+    "near": 0.1417,
+    "far": 0.2422
+   },
+   "comb_vs_time": {
+    "comb": 0.3669,
+    "time": 0.4538
+   },
+   "p1": 0.1891
+  },
+  "S09": {
+   "pairs": {
+    "n": 15,
+    "rho": -0.315
+   },
+   "residual": 0.25,
+   "typicality": {
+    "near": 0.3183,
+    "far": 0.2667
+   },
+   "comb_vs_time": {
+    "comb": 0.4028,
+    "time": 0.2917
+   },
+   "p1": 0.3194
+  },
+  "S10": {
+   "pairs": {
+    "n": 15,
+    "rho": 0.314
+   },
+   "residual": 0.2431,
+   "typicality": {
+    "near": 0.4367,
+    "far": 0.2583
+   },
+   "comb_vs_time": {
+    "comb": 0.4625,
+    "time": 0.4798
+   },
+   "p1": 0.3461
+  },
+  "S11": {
+   "pairs": {
+    "n": 15,
+    "rho": 0.065
+   },
+   "residual": 0.3333,
+   "typicality": {
+    "near": 0.2822,
+    "far": 0.5044
+   },
+   "comb_vs_time": {
+    "comb": 0.5417,
+    "time": 0.5833
+   },
+   "p1": 0.3611
+  },
+  "S12": {
+   "pairs": {
+    "n": 15,
+    "rho": 0.006
+   },
+   "residual": 0.1242,
+   "typicality": {
+    "near": 0.1783,
+    "far": 0.2883
+   },
+   "comb_vs_time": {
+    "comb": 0.3866,
+    "time": 0.5056
+   },
+   "p1": 0.2141
+  },
+  "S13": {
+   "pairs": {
+    "n": 15,
+    "rho": 0.109
+   },
+   "residual": 0.2637,
+   "typicality": {
+    "near": 0.33,
+    "far": 0.3533
+   },
+   "comb_vs_time": {
+    "comb": 0.4689,
+    "time": 0.4322
+   },
+   "p1": 0.3233
+  },
+  "S14": {
+   "pairs": {
+    "n": 15,
+    "rho": -0.127
+   },
+   "residual": 0.2576,
+   "typicality": {
+    "near": 0.185,
+    "far": 0.3233
+   },
+   "comb_vs_time": {
+    "comb": 0.3396,
+    "time": 0.3258
+   },
+   "p1": 0.2727
+  },
+  "S15": {
+   "pairs": {
+    "n": 15,
+    "rho": -0.327
+   },
+   "residual": 0.1591,
+   "typicality": {
+    "near": 0.3,
+    "far": 0.0833
+   },
+   "comb_vs_time": {
+    "comb": 0.2816,
+    "time": 0.3258
+   },
+   "p1": 0.202
+  }
+ },
+ "group": {
+  "rho_mean": 0.096,
+  "n_pairs_per_subject": [
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15
+  ],
+  "wilcoxon_p_greater": 0.16513,
+  "n_rho_positive": 9,
+  "residual_mean": 0.2267,
+  "p1_mean": 0.285,
+  "residual_vs_p1_p": 0.0003,
+  "near_mean": 0.2937,
+  "far_mean": 0.2883,
+  "typicality_p": 0.9032
+ }
+}

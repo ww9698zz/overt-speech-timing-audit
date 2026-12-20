@@ -1,0 +1,56 @@
+{
+ "word_count_mismatch": [],
+ "vowel_count_mismatch": [
+  {
+   "subject": "S01",
+   "got": [
+    14,
+    10,
+    12,
+    11,
+    10
+   ],
+   "paper": [
+    14,
+    10,
+    12,
+    10,
+    10
+   ]
+  }
+ ],
+ "word_ok": 15,
+ "vowel_ok": 14,
+ "word_structure": {
+  "arriba": {
+   "n_voiced_windows": 715,
+   "dur_median": 0.67,
+   "nseg_mode": 2
+  },
+  "abajo": {
+   "n_voiced_windows": 732,
+   "dur_median": 0.68,
+   "nseg_mode": 2
+  },
+  "adelante": {
+   "n_voiced_windows": 716,
+   "dur_median": 0.8,
+   "nseg_mode": 2
+  },
+  "atras": {
+   "n_voiced_windows": 723,
+   "dur_median": 0.64,
+   "nseg_mode": 2
+  },
+  "derecha": {
+   "n_voiced_windows": 720,
+   "dur_median": 0.71,
+   "nseg_mode": 2
+  },
+  "izquierda": {
+   "n_voiced_windows": 736,
+   "dur_median": 0.66,
+   "nseg_mode": 2
+  }
+ }
+}

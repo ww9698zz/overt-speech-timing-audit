@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-12",
+ "method": "For every subject four command-word trials and one vowel trial are rendered (60 command-word and 15 vowel trials in total); the detected segments and the threshold crossings of the envelope were checked by eye (annot_check/Sxx.png).",
+ "criterion": "At least 90% of the trials with an onset deviation within 50 ms.",
+ "result": {
+  "word_trials_checked": 60,
+  "onset_agree": 60,
+  "notes": [
+   "S01-S10, S12-S15: detected segments and voicing bursts correspond one to one; clear onsets.",
+   "S06: some of the drawn trials start voicing at about 0.4 s (before the first analysis window); genuine early voicing, flagged as early.",
+   "S11: high noise floor (about -40 dB); noise crossing the threshold produces false segments; the onsets of genuine voicing are still correct; trials with false segments are caught by the flags and excluded from T2/T4.",
+   "S09/S15: a few vowel trials start with a false segment (affects only descriptive vowel features; not part of the primary endpoint)."
+  ],
+  "verdict": "pass"
+ },
+ "flagged_word_trials_total": 31
+}

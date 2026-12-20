@@ -1,0 +1,242 @@
+[
+ {
+  "subject": "S01",
+  "n_train": 53,
+  "dist_to_test_median": 9.0,
+  "dist_to_test_iqr": [
+   6.0,
+   15.0
+  ],
+  "n_test": 132,
+  "ba_transfer": 0.1479,
+  "binom_thr": 0.2196969696969697,
+  "above_binom": false,
+  "shuffle_p": 0.7512,
+  "null_mean": 0.1667,
+  "ba_overt_cv": 0.2444
+ },
+ {
+  "subject": "S02",
+  "n_train": 70,
+  "dist_to_test_median": 6.0,
+  "dist_to_test_iqr": [
+   3.2,
+   9.0
+  ],
+  "n_test": 225,
+  "ba_transfer": 0.176,
+  "binom_thr": 0.2088888888888889,
+  "above_binom": false,
+  "shuffle_p": 0.3433,
+  "null_mean": 0.1677,
+  "ba_overt_cv": 0.3384
+ },
+ {
+  "subject": "S03",
+  "n_train": 82,
+  "dist_to_test_median": 8.5,
+  "dist_to_test_iqr": [
+   4.2,
+   13.0
+  ],
+  "n_test": 192,
+  "ba_transfer": 0.1628,
+  "binom_thr": 0.21354166666666666,
+  "above_binom": false,
+  "shuffle_p": 0.5672,
+  "null_mean": 0.1663,
+  "ba_overt_cv": 0.2692
+ },
+ {
+  "subject": "S04",
+  "n_train": 74,
+  "dist_to_test_median": 8.0,
+  "dist_to_test_iqr": [
+   4.0,
+   13.0
+  ],
+  "n_test": 230,
+  "ba_transfer": 0.1788,
+  "binom_thr": 0.20869565217391303,
+  "above_binom": false,
+  "shuffle_p": 0.2687,
+  "null_mean": 0.1662,
+  "ba_overt_cv": 0.2857
+ },
+ {
+  "subject": "S05",
+  "n_train": 64,
+  "dist_to_test_median": 6.0,
+  "dist_to_test_iqr": [
+   3.0,
+   16.2
+  ],
+  "n_test": 159,
+  "ba_transfer": 0.1447,
+  "binom_thr": 0.2138364779874214,
+  "above_binom": false,
+  "shuffle_p": 0.7562,
+  "null_mean": 0.1639,
+  "ba_overt_cv": 0.4644
+ },
+ {
+  "subject": "S06",
+  "n_train": 81,
+  "dist_to_test_median": 13.0,
+  "dist_to_test_iqr": [
+   7.0,
+   20.0
+  ],
+  "n_test": 89,
+  "ba_transfer": 0.1748,
+  "binom_thr": 0.23595505617977527,
+  "above_binom": false,
+  "shuffle_p": 0.3831,
+  "null_mean": 0.1697,
+  "ba_overt_cv": 0.3425
+ },
+ {
+  "subject": "S07",
+  "n_train": 75,
+  "dist_to_test_median": 6.0,
+  "dist_to_test_iqr": [
+   3.0,
+   13.5
+  ],
+  "n_test": 228,
+  "ba_transfer": 0.1501,
+  "binom_thr": 0.20614035087719298,
+  "above_binom": false,
+  "shuffle_p": 0.7811,
+  "null_mean": 0.1669,
+  "ba_overt_cv": 0.102
+ },
+ {
+  "subject": "S08",
+  "n_train": 79,
+  "dist_to_test_median": 6.0,
+  "dist_to_test_iqr": [
+   3.5,
+   14.5
+  ],
+  "n_test": 225,
+  "ba_transfer": 0.2004,
+  "binom_thr": 0.2088888888888889,
+  "above_binom": false,
+  "shuffle_p": 0.0796,
+  "null_mean": 0.1661,
+  "ba_overt_cv": 0.1891
+ },
+ {
+  "subject": "S09",
+  "n_train": 72,
+  "dist_to_test_median": 6.0,
+  "dist_to_test_iqr": [
+   3.0,
+   9.0
+  ],
+  "n_test": 226,
+  "ba_transfer": 0.1768,
+  "binom_thr": 0.2079646017699115,
+  "above_binom": false,
+  "shuffle_p": 0.2935,
+  "null_mean": 0.1669,
+  "ba_overt_cv": 0.3194
+ },
+ {
+  "subject": "S10",
+  "n_train": 79,
+  "dist_to_test_median": 6.0,
+  "dist_to_test_iqr": [
+   3.0,
+   9.0
+  ],
+  "n_test": 208,
+  "ba_transfer": 0.1488,
+  "binom_thr": 0.21153846153846154,
+  "above_binom": false,
+  "shuffle_p": 0.7612,
+  "null_mean": 0.1645,
+  "ba_overt_cv": 0.3461
+ },
+ {
+  "subject": "S11",
+  "n_train": 72,
+  "dist_to_test_median": 7.0,
+  "dist_to_test_iqr": [
+   4.0,
+   11.0
+  ],
+  "n_test": 198,
+  "ba_transfer": 0.167,
+  "binom_thr": 0.21212121212121213,
+  "above_binom": false,
+  "shuffle_p": 0.5274,
+  "null_mean": 0.1689,
+  "ba_overt_cv": 0.3611
+ },
+ {
+  "subject": "S12",
+  "n_train": 66,
+  "dist_to_test_median": 7.0,
+  "dist_to_test_iqr": [
+   4.0,
+   9.8
+  ],
+  "n_test": 163,
+  "ba_transfer": 0.1378,
+  "binom_thr": 0.2147239263803681,
+  "above_binom": false,
+  "shuffle_p": 0.9154,
+  "null_mean": 0.1677,
+  "ba_overt_cv": 0.2141
+ },
+ {
+  "subject": "S13",
+  "n_train": 83,
+  "dist_to_test_median": 9.0,
+  "dist_to_test_iqr": [
+   5.0,
+   12.0
+  ],
+  "n_test": 224,
+  "ba_transfer": 0.1659,
+  "binom_thr": 0.20982142857142858,
+  "above_binom": false,
+  "shuffle_p": 0.4975,
+  "null_mean": 0.167,
+  "ba_overt_cv": 0.3233
+ },
+ {
+  "subject": "S14",
+  "n_train": 70,
+  "dist_to_test_median": 7.0,
+  "dist_to_test_iqr": [
+   4.0,
+   10.8
+  ],
+  "n_test": 172,
+  "ba_transfer": 0.1366,
+  "binom_thr": 0.21511627906976744,
+  "above_binom": false,
+  "shuffle_p": 0.8408,
+  "null_mean": 0.1648,
+  "ba_overt_cv": 0.2727
+ },
+ {
+  "subject": "S15",
+  "n_train": 68,
+  "dist_to_test_median": 8.5,
+  "dist_to_test_iqr": [
+   4.8,
+   14.0
+  ],
+  "n_test": 181,
+  "ba_transfer": 0.1684,
+  "binom_thr": 0.2154696132596685,
+  "above_binom": false,
+  "shuffle_p": 0.4577,
+  "null_mean": 0.1667,
+  "ba_overt_cv": 0.202
+ }
+]

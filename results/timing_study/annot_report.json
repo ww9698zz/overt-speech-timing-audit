@@ -1,0 +1,77 @@
+{
+ "cue_check": {
+  "win1": {
+   "n_voiced": 1086,
+   "n_total": 1088,
+   "onset_median": 1.08,
+   "onset_iqr": [
+    0.98,
+    1.18
+   ]
+  },
+  "win2": {
+   "n_voiced": 1086,
+   "n_total": 1088,
+   "onset_median": 1.81,
+   "onset_iqr": [
+    1.68,
+    1.93
+   ]
+  },
+  "win3": {
+   "n_voiced": 1086,
+   "n_total": 1088,
+   "onset_median": 2.59,
+   "onset_iqr": [
+    2.44,
+    2.72
+   ]
+  },
+  "win4": {
+   "n_voiced": 1084,
+   "n_total": 1088,
+   "onset_median": 3.34,
+   "onset_iqr": [
+    3.19,
+    3.49
+   ]
+  }
+ },
+ "n_trials": 1974,
+ "n_word": 1088,
+ "n_vowel": 886,
+ "atypical": [
+  "S01#47(|early)",
+  "S04#68(|early)",
+  "S06#9(|early)",
+  "S06#33(|early)",
+  "S06#37(|early)",
+  "S06#93(|early)",
+  "S06#119(|early)",
+  "S06#123(few)",
+  "S06#134(|early)",
+  "S10#2(|early)",
+  "S10#32(|early)",
+  "S10#39(|early)",
+  "S10#60(|early)",
+  "S10#97(few)",
+  "S10#120(|early)",
+  "S11#34(|early)",
+  "S11#37(|early)",
+  "S11#38(|early)",
+  "S11#40(|early)",
+  "S11#41(|early)",
+  "S11#43(|early)",
+  "S11#45(|early)",
+  "S11#51(|early)",
+  "S11#53(|early)",
+  "S11#119(|early)",
+  "S13#15(|early)",
+  "S13#51(|early)",
+  "S15#27(|early)",
+  "S15#30(|early)",
+  "S15#82(|early)",
+  "S15#89(|early)"
+ ],
+ "vowel_interrupted": 65
+}

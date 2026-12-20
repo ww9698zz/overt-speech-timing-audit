@@ -1,0 +1,4 @@
+{
+  "data_root": "<path to the UNER dataset folder containing S01 ... S15>",
+  "note": "Official UNER imagined-speech dataset (Pressel Coretto et al. 2017, DOI 10.1117/12.2255697): http://fich.unl.edu.ar/sinc/downloads/imagined_speech/. Set data_root to your local copy."
+}

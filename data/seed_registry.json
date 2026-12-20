@@ -1,0 +1,12 @@
+{
+  "ml_within_seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+  "ml_mixed_seeds": [0, 1, 2, 3, 4],
+  "ml_loso_folds": "leave-one-subject-out; no randomness (LOSO is deterministic)",
+  "dl_seeds": [0, 1, 2, 3, 4],
+  "cv_k_within": 10,
+  "notes": [
+    "Seed registry (analysis plan, Sections 4.4-5): the configuration of every experiment run must refer to a seed group of this file; seeds must not be changed ad hoc.",
+    "Within-subject main protocol = StratifiedKFold(shuffle, seed); libsvm simulation control = KFold(shuffle, seed) (libsvm -v 10 is a random, non-stratified split).",
+    "Changing this file is a change of plan; it must be recorded in FREEZE/CHANGELOG and frozen again."
+  ]
+}
